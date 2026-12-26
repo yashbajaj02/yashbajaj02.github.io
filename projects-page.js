@@ -25,7 +25,7 @@ function preview(project, index) {
 function renderProjects() {
   const isProgress = p => (p.status || (p.live ? 'Live' : 'In progress')) === 'In progress';
   const projects = document.body.dataset.page === 'projects'
-    ? [...content.projects].reverse().sort((a,b) => Number(isProgress(b))-Number(isProgress(a)))
+    ? [...content.projects]
     : content.projects.filter(p => p.featured && !isProgress(p));
   $('#project-grid').innerHTML = projects.map((p,i) => ({p,i})).filter(({p}) => activeFilter === 'All' || p.category === activeFilter).map(({p,i}) => `<article class="project-card">${preview(p,i)}<div class="card-content"><div class="card-meta">${escapeHtml(p.label || p.category)} · ${escapeHtml(p.status || (p.live ? "Live" : "In progress"))}</div><h3>${escapeHtml(p.name)}</h3><p>${escapeHtml(p.description)}</p><div class="card-bottom"><div class="tags">${tags(p.stack)}</div><div class="card-actions"><button class="detail-link" data-project="${escapeHtml(p.id)}">View details ↗</button></div></div></div></article>`).join('');
 }
