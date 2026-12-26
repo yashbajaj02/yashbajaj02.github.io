@@ -73,5 +73,4 @@
     },{rootMargin:'-25% 0px -65% 0px'});
     sections.forEach(section=>active.observe(section));
   }
-  document.querySelector('.mascot-launcher')?.addEventListener('click', () => document.querySelector('#contact')?.scrollIntoView({behavior:'smooth'}));
 })();
