@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ef">
+  <meta name="description" content="Yash Bajaj — university student building full-stack applications and AI-powered tools.">
+  <title>Yash Bajaj — University Student</title>
+  <link rel="icon" href="/public/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script><script src="/motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Yash Bajaj, home"><span class="brand-mark">Y<span>B</span></span><span class="brand-name">Yash Bajaj<small>University Student</small></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu <span>☰</span></button>
+      <nav id="nav-links" aria-label="Main navigation">
+        <a href="/projects.html">Projects</a><a href="#about">About</a><a href="#experience">Experience</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow hero-eyebrow"><span class="pulse"></span> YASH BAJAJ <span class="eyebrow-rule"></span> UNIVERSITY STUDENT</div>
+        <h1 id="hero-title">Building useful<br><em>digital products.</em></h1>
+        <p id="intro">I’m Yash Bajaj, a software engineer building full-stack applications, AI-powered tools, and thoughtful digital experiences.</p>
+        <div class="hero-focus"><span>Full-stack web</span><span>Applied AI</span><span>Interface craft</span></div><div class="hero-actions">
+          <a class="button primary" href="/projects.html">Explore all projects <span aria-hidden="true">↗</span></a>
+          <a class="button secondary" href="/resume.html">Resume <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-grid"></div>
+        <img src="/public/assets/yash-character.webp" alt="" width="1000" height="1000">
+        <span class="art-label"><i></i> YASH / 01</span>
+        <span class="art-cross">✳</span>
+      </div>
+      <div class="hero-bottom" aria-hidden="true"><span>PORTFOLIO / 2026</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section strengths-section" id="strengths" aria-labelledby="strengths-title">
+      <div class="kicker"><span>WHAT I BRING</span> / CODE + PRODUCT THINKING</div>
+      <div class="strengths-head"><h2 id="strengths-title">More than a stack<span class="period">.</span></h2><p>From the interface people touch to the systems and models behind it.</p></div>
+      <div id="strength-grid" class="strength-grid"></div>
+    </section>
+    <section class="section work-section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <div><div class="kicker"><span>01</span> / SELECTED PROJECTS</div><h2 id="work-title">Selected work<span class="period">.</span></h2></div>
+        <div class="filters" aria-label="Filter projects"><button class="active" data-filter="All" aria-pressed="true">All work</button><button data-filter="Dashboard" aria-pressed="false">Dashboards</button><button data-filter="Web app" aria-pressed="false">Web apps</button><button data-filter="AI / ML" aria-pressed="false">AI / ML</button></div>
+      </div>
+      <div class="project-grid" id="project-grid"></div><a class="button catalog-link" href="/projects.html">View all projects ↗</a>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="kicker"><span>02</span> / ABOUT ME</div>
+      <div class="about-grid">
+        <div><h2 id="about-title">A little about me<span class="period">.</span></h2><p class="about-copy" id="about-copy"></p></div>
+        <div class="skills-panel"><h3>Technical toolkit</h3><div id="skills"></div></div>
+      </div>
+    </section>
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="kicker"><span>03</span> / PROFESSIONAL JOURNEY</div>
+      <h2 id="experience-title">Experience<span class="period">.</span></h2>
+      <div id="experience-list" class="experience-list"></div>
+      <div id="education" class="education"></div><div id="certifications" class="education"></div>
+    </section>
+    <section class="section" id="more" aria-labelledby="more-title">
+      <div class="kicker"><span>04</span> / MORE BUILDS</div>
+      <h2 id="more-title">More projects<span class="period">.</span></h2>
+      <div id="more-projects" class="more-grid"></div>
+    </section>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="kicker"><span>05</span> / GET IN TOUCH</div>
+      <h2 id="contact-title">Let’s build something<span>.</span></h2>
+      <p>Have a project or opportunity in mind? Email me or connect on LinkedIn and GitHub.</p>
+      <div class="contact-actions"><a class="button primary" id="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=bajajyash06%40gmail.com" target="_blank" rel="noopener noreferrer">Email me ↗</a><button class="button secondary" id="copy-email">Copy email</button></div>
+      <div class="contact-socials"><a href="https://linkedin.com/in/yashbajaj02/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/yashbajaj02" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div><span id="copy-status" role="status" aria-live="polite"></span>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Yash Bajaj</span><div><a id="github" href="https://github.com/yashbajaj02" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a id="linkedin" href="https://linkedin.com/in/yashbajaj02/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><button class="dialog-close" aria-label="Close project details">×</button><div id="dialog-content"></div></div></dialog>
+  <noscript><p class="noscript">Please enable JavaScript to view the project and experience details.</p></noscript>
+</body>
+</html>
