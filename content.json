@@ -1,0 +1,243 @@
+{
+  "name": "Yash Bajaj",
+  "title": "B.Tech CSE (AI) Student",
+  "email": "bajajyash06@gmail.com",
+  "github": "https://github.com/yashbajaj02",
+  "linkedin": "https://linkedin.com/in/yashbajaj02/",
+  "intro": "I’m Yash, a Computer Science (AI) student who builds full-stack products, explores machine learning, and cares about how software feels to use.",
+  "about": "I study Computer Science (AI) at Parul University. My GitHub work covers product interfaces, back-end APIs, data analysis, and machine learning. I like projects where the whole journey matters, from understanding the problem to making a useful interface.",
+  "projects": [
+    {
+      "id": "ipo",
+      "name": "IPO Deals",
+      "category": "Dashboard",
+      "label": "Market dashboard",
+      "description": "A mobile-first Indian IPO and allotment tracker for exploring upcoming issues, open bids, offer details, listing timelines, and market signals.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Market Data",
+        "Responsive UI"
+      ],
+      "live": "https://app.ipodeals.workers.dev/",
+      "repo": "",
+      "featured": true,
+      "audience": "Investors following Indian IPOs",
+      "value": "Makes issue status and listing information easier to find on mobile.",
+      "image": "/public/assets/preview-ipo.webp"
+    },
+    {
+      "id": "filewise",
+      "name": "Filewise",
+      "category": "Web app",
+      "label": "File utility",
+      "description": "An in-progress file utility platform for PDF, image, and document processing.",
+      "stack": [
+        "React",
+        "Flask",
+        "Python"
+      ],
+      "live": "",
+      "repo": "https://github.com/yashbajaj02/Filewise",
+      "featured": false,
+      "audience": "People and teams handling documents",
+      "value": "Brings common file tasks into one workspace, reducing tool switching."
+    },
+    {
+      "id": "splity",
+      "name": "Splity",
+      "category": "Web app",
+      "label": "Expense sharing",
+      "description": "A full-stack expense-sharing app for groups to track shared bills, balances, and QR-based UPI settlements. It supports real-time updates, authentication, and a responsive PWA experience.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "live": "https://splitypay.vercel.app/",
+      "repo": "https://github.com/yashbajaj02/Splity",
+      "featured": true,
+      "audience": "Groups sharing expenses",
+      "value": "Makes shared balances and settlement steps clear to everyone in a group.",
+      "image": "/public/assets/preview-splity.webp"
+    },
+    {
+      "id": "connect",
+      "name": "Connect",
+      "category": "Web app",
+      "label": "Developer portfolio",
+      "description": "A personal portfolio and developer hub with a project dashboard, image optimization, authentication, and data management.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Supabase",
+        "Cloudinary"
+      ],
+      "live": "https://connectyash.vercel.app/",
+      "repo": "https://github.com/yashbajaj02/connect-yash",
+      "featured": false,
+      "audience": "Developers presenting their work",
+      "value": "Gives visitors a central place to explore projects and lets the owner manage updates.",
+      "image": "/public/assets/preview-connect.webp"
+    },
+    {
+      "id": "phishguard",
+      "name": "PhishGuard",
+      "category": "AI / ML",
+      "label": "Phishing detection",
+      "description": "A phishing URL detection project that combines URL and domain signals with a Random Forest model, FastAPI endpoints, and a React interface.",
+      "stack": [
+        "Python",
+        "Random Forest",
+        "FastAPI",
+        "React",
+        "Tailwind CSS"
+      ],
+      "live": "",
+      "repo": "https://github.com/yashbajaj02/PhishGaurd",
+      "featured": false,
+      "status": "In progress",
+      "audience": "People checking suspicious links",
+      "value": "Explores multiple signals to help assess phishing risk."
+    },
+    {
+      "id": "book-search",
+      "name": "Modern Book Search",
+      "category": "Web app",
+      "label": "Book discovery",
+      "description": "A responsive Google Books search interface with live autocomplete, keyboard navigation, book details, and smooth visual interactions.",
+      "stack": [
+        "JavaScript",
+        "CSS",
+        "Google Books API"
+      ],
+      "live": "https://yashbajaj02.github.io/Modern-Book-Search/",
+      "repo": "https://github.com/yashbajaj02/Modern-Book-Search",
+      "featured": true,
+      "status": "Live",
+      "audience": "Readers discovering books",
+      "value": "Makes finding and previewing books fast and easy.",
+      "image": "/public/assets/preview-book-search.webp"
+    },
+    {
+      "id": "stress-analysis",
+      "name": "AI Stress Analysis",
+      "category": "Data / AI",
+      "label": "Lifestyle analysis",
+      "description": "Analyzes lifestyle inputs such as sleep and activity to calculate stress scores, visualize patterns, and generate rule-based recommendations.",
+      "stack": [
+        "Python",
+        "NumPy",
+        "SciPy",
+        "Matplotlib"
+      ],
+      "live": "https://yashbajaj02.github.io/AI-Stress-Analysis-System/",
+      "repo": "https://github.com/yashbajaj02/AI-Stress-Analysis-System",
+      "featured": false,
+      "status": "Completed",
+      "audience": "People exploring lifestyle patterns",
+      "value": "Turns daily habit data into visual insights."
+    },
+    {
+      "id": "pricewise",
+      "name": "PriceWise",
+      "category": "Web app",
+      "label": "Price comparison",
+      "description": "A product price comparison concept for searching products and comparing indicative prices across sellers. Backend integrations are planned.",
+      "stack": [
+        "React",
+        "Tailwind CSS",
+        "JavaScript"
+      ],
+      "live": "",
+      "repo": "https://github.com/yashbajaj02/pricewise",
+      "featured": false,
+      "status": "In progress",
+      "audience": "Online shoppers",
+      "value": "Brings price discovery into one place."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Perplexity",
+      "role": "Campus Ambassador",
+      "dates": "Oct 2025 – Nov 2025",
+      "location": "Vadodara, Gujarat, India",
+      "details": [
+        "Helped students explore Perplexity for research and learning, and collected user feedback."
+      ]
+    }
+  ],
+  "education": {
+    "school": "Parul University",
+    "degree": "Bachelor of Technology, Computer Science (AI)",
+    "$source": "LinkedIn profile PDF",
+    "dates": "Sep 2024 – Dec 2028",
+    "gpa": ""
+  },
+  "skills": [
+    {
+      "name": "Front end",
+      "items": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "CSS",
+        "Tailwind CSS",
+        "Responsive UI"
+      ]
+    },
+    {
+      "name": "Back end & data",
+      "items": [
+        "Python",
+        "FastAPI",
+        "Flask",
+        "Supabase",
+        "PostgreSQL",
+        "SQLite"
+      ]
+    },
+    {
+      "name": "AI & analysis",
+      "items": [
+        "Random Forest",
+        "NumPy",
+        "SciPy",
+        "Matplotlib",
+        "Data visualization"
+      ]
+    }
+  ],
+  "additionalProjects": [],
+  "certifications": [
+    "IT Specialist – JavaScript",
+    "Operating Systems Basics",
+    "AWS Academy Graduate – Cloud Foundations",
+    "IT Specialist – HTML and CSS"
+  ],
+  "emailSubject": "Hello Yash — project, opportunity or collaboration",
+  "emailBody": "Hi Yash,\n\nI came across your portfolio and would love to connect. I have a project, opportunity, or idea I’d like to discuss with you.\n\nHere are a few details:\n\nLooking forward to hearing from you!\n\nBest,\n",
+  "whatsappUrl": "",
+  "strengths": [
+    {
+      "number": "01",
+      "title": "Build the whole product",
+      "text": "Splity combines a React interface with Supabase authentication, data, real-time updates, and a mobile-friendly PWA."
+    },
+    {
+      "number": "02",
+      "title": "Connect AI to real problems",
+      "text": "PhishGuard explores phishing detection with URL signals, a Random Forest model, a FastAPI back end, and a React interface."
+    },
+    {
+      "number": "03",
+      "title": "Make interfaces easy to use",
+      "text": "Modern Book Search uses the Google Books API with live suggestions, keyboard controls, responsive layout, and considered visual design."
+    }
+  ]
+}
