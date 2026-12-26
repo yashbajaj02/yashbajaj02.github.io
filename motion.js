@@ -18,7 +18,7 @@
     if (!ticking) { ticking = true; requestAnimationFrame(updateScroll); }
   }, {passive:true});
   updateScroll();
-  const targets = '.section-heading,.strength-card,.project-card,.about-grid,.experience-item,.education,.more-card,.contact-section,.resume-section';
+  const targets = '.section-heading,.strength-card,.project-card,.about-grid,.experience-item,.education,.more-card,.contact-section,.resume-section,.notes-list article,.notes-heading';
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) if (entry.isIntersecting) {
       entry.target.classList.add('in-view');
@@ -73,4 +73,5 @@
     },{rootMargin:'-25% 0px -65% 0px'});
     sections.forEach(section=>active.observe(section));
   }
+  document.querySelector('.mascot-launcher')?.addEventListener('click', () => document.querySelector('#contact')?.scrollIntoView({behavior:'smooth'}));
 })();
